@@ -1,10 +1,10 @@
 {
-  "name": "@mcpservers/openrouterai",
+  "name": "@iflow-mcp/heltonteixeira-openrouterai",
   "version": "2.3.0",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "openrouterai": "dist/index.js"
+    "iflow-mcp_heltonteixeira-openrouterai": "dist/index.js"
   },
   "files": [
     "dist",

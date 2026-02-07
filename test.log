@@ -1,0 +1,30 @@
+2026-02-07 03:16:13,330 - INFO - 🚀 启动MCP服务器: node dist/index.js
+2026-02-07 03:16:15,333 - INFO - ✅ MCP服务器启动成功
+2026-02-07 03:16:15,333 - INFO - 📤 发送请求: initialize
+2026-02-07 03:16:15,337 - INFO - 📥 收到响应: 1
+2026-02-07 03:16:15,337 - INFO - ✅ 初始化成功
+2026-02-07 03:16:15,337 - INFO - 📤 发送请求: tools/list
+2026-02-07 03:16:15,338 - INFO - 📥 收到响应: 2
+2026-02-07 03:16:15,338 - INFO - 🛠️  成功获取到 4 个工具:
+2026-02-07 03:16:15,338 - INFO -    1. chat_completion
+2026-02-07 03:16:15,338 - INFO -       描述: Sends conversational context (messages) to OpenRouter.ai for completion using a specified model. Use this for dialogue, text generation, or instruction-following tasks. Supports advanced provider routing and parameter overrides. Returns the generated text response.
+2026-02-07 03:16:15,338 - INFO -       参数: ['model', 'messages', 'temperature', 'max_tokens', 'provider']
+2026-02-07 03:16:15,338 - INFO - 
+2026-02-07 03:16:15,338 - INFO -    2. search_models
+2026-02-07 03:16:15,338 - INFO -       描述: Queries the OpenRouter.ai model registry, filtering by various criteria like capabilities, pricing, or provider. Use this to discover models suitable for specific needs. Returns a list of matching model metadata objects.
+2026-02-07 03:16:15,338 - INFO -       参数: ['query', 'provider', 'minContextLength', 'maxContextLength', 'maxPromptPrice', 'maxCompletionPrice', 'capabilities', 'limit']
+2026-02-07 03:16:15,338 - INFO - 
+2026-02-07 03:16:15,338 - INFO -    3. get_model_info
+2026-02-07 03:16:15,338 - INFO -       描述: Retrieves the complete metadata for a single OpenRouter.ai model specified by its unique ID. Use this when you know the model ID and need its full details (pricing, context limits, capabilities, etc.). Returns a model information object.
+2026-02-07 03:16:15,338 - INFO -       参数: ['model']
+2026-02-07 03:16:15,338 - INFO - 
+2026-02-07 03:16:15,338 - INFO -    4. validate_model
+2026-02-07 03:16:15,338 - INFO -       描述: Verifies if a given model ID exists within the OpenRouter.ai registry. Use this for a quick check of model ID validity before making other API calls. Returns a boolean value (`true` if valid, `false` otherwise).
+2026-02-07 03:16:15,338 - INFO -       参数: ['model']
+2026-02-07 03:16:15,338 - INFO - 
+2026-02-07 03:16:15,338 - INFO - 🎉 所有测试通过！
+2026-02-07 03:16:15,344 - INFO - 🧹 服务器进程已清理
+
+🔄 开始测试...
+
+✅ 测试成功！MCP服务器可以正常调用list_tools
